@@ -38,7 +38,7 @@ export default function Home() {
       <section className="hero">
         <div className="hero-copy">
           <p className="eyebrow"><span /> A NEW LOCAL RESOURCE IS ON THE WAY</p>
-          <h1>Cleaner spaces.<br /><em>Peace of mind.</em></h1>
+          <h1>Haroon<br /><em>Rana.</em></h1>
           <p className="hero-description">
             We’re building a helpful online resource for sewage cleanup and
             restoration information in Norfolk, Nebraska. Our new website will
